@@ -1,0 +1,214 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: black;
+    background-color: #f0f0f0;
+    line-height: 1.6;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    padding-top: 100px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+header {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 3px solid blue;
+    transition: background-color 0.4s ease;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: blue;
+    margin-bottom: 5px;
+}
+
+nav {
+    background-color: blue;
+    padding: 10px 0;
+    margin-top: 5px;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+article {
+    flex: 2;
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border-left: 5px solid blue;
+}
+
+article header h2 {
+    color: blue;
+    margin-bottom: 5px;
+    border-bottom: 2px dotted blue;
+    padding-bottom: 5px;
+}
+
+aside {
+    flex: 1;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+aside h3 {
+    color: blue;
+    margin-bottom: 15px;
+    border-bottom: 2px solid blue;
+    padding-bottom: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+}
+
+.grid-container .item {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+article:hover, .item:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    transform: translateY(-5px);
+
+}
+
+.gallery {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+}
+
+.gallery h2 {
+    color: blue;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+@media (min-width: 480px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+    main {
+        flex-direction: row;
+    }
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    main {
+        max-width: 1200px;
+        margin: auto;
+    }
+    body {
+        font-size: 18px;
+    }
+    .grid-container {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+}
+
+nav {
+    transition: 0.3 ease;
+}
+
+nav.show-nav {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+nav {
+    opacity: 0;
+    pointer-events: none;
+}
+
+body.dark {
+    background-color: #222;
+    color: #eee;
+}
+
+body.dark nav a {
+    color: #fff;
+}
+
+header:hover {
+    background-color: lightblue;
+}
+
+body.scroll-bg-1 {
+    background-color: red;
+}
+
+body.scroll-bg-2 {
+    background-color: green;
+}
+
+body.scroll-bg-3 {
+    background-color: blue;
+}
+
+nav.font-large ul li a {
+    font-size: 1.2em;
+}
